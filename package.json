@@ -1,0 +1,35 @@
+{
+  "name": "ui-automation-webapp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "nodemon --ignore artifacts server/index.js",
+    "server:start": "node server/index.js",
+    "client:dev": "vite --host 127.0.0.1",
+    "appium:android": "appium --base-path /wd/hub",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "appium": "^3.5.2",
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "lucide-react": "^0.468.0",
+    "nodemon": "^3.1.9",
+    "openai": "^4.77.0",
+    "pg": "^8.22.0",
+    "playwright": "^1.49.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.7",
+    "webdriverio": "^9.29.0"
+  },
+  "devDependencies": {
+    "appium-uiautomator2-driver": "^7.6.2"
+  }
+}
